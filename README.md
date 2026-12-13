@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/icon.png" alt="善解螢幕鍵盤 Icon" width="96" />
   <h1>善解螢幕鍵盤 (BopoMola-OSK / shanjie-osk)</h1>
-  <p>專為 <strong>善解 (Shanjie)</strong> 輸入法打造的純 Rust 原生 Win32 + Direct2D 螢幕小鍵盤</p>
+  <p>專為 <strong><a href="https://github.com/Nanako0129/BopoMola">善解 (Shanjie / BopoMola)</a></strong> 輸入法打造的純 Rust 原生 Win32 + Direct2D 螢幕小鍵盤</p>
 </div>
 
 ---
@@ -28,7 +28,7 @@
 ## 系統需求
 
 1. **作業系統**：Windows 10 / Windows 11 (x64)
-2. **必要前置軟體**：須先安裝 **[善解 (Shanjie)](https://github.com/)** 輸入法（程式啟動時會檢查 `C:\Program Files\Shanjie\shanjie_tip.dll` 與 `shanjie-host.exe`）。
+2. **必要前置軟體**：須先安裝 **[善解 (Shanjie / BopoMola)](https://github.com/Nanako0129/BopoMola)** 輸入法（程式啟動時會檢查 `C:\Program Files\Shanjie\shanjie_tip.dll` 與 `shanjie-host.exe`）。
 
 ---
 

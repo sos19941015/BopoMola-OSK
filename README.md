@@ -19,9 +19,7 @@
 
 ## 畫面截圖
 
-> 歡迎自行將執行畫面截圖存為 `assets/screenshot.png`（目前尚未於無頭環境擷取實機桌面截圖）。
-
-<!-- ![善解螢幕鍵盤截圖](assets/screenshot.png) -->
+![善解螢幕鍵盤截圖](assets/screenshot.png)
 
 ---
 
